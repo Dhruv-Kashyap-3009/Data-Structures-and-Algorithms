@@ -28,16 +28,6 @@ class Solution {
         Set<Integer> isRestricted = new HashSet<>();
         for(int val : restricted) isRestricted.add(val);
 
-        int maxNodes = 0;
-
-        // for(int i=0;i<n;i++){
-        //     if(!isVisited[i] && !isRestricted.contains(i)){
-        //         int nodes = dfs(adj, i, isVisited, isRestricted);
-
-        //         maxNodes = Math.max(maxNodes, nodes);
-        //     }
-        // }
-
         return dfs(adj, 0, isVisited, isRestricted);
     }
 }
