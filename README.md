@@ -701,6 +701,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [2368-reachable-nodes-with-restrictions](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level) |
+| [2477-minimum-fuel-cost-to-report-to-the-capital](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2477-minimum-fuel-cost-to-report-to-the-capital) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
@@ -760,6 +761,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2477-minimum-fuel-cost-to-report-to-the-capital](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2477-minimum-fuel-cost-to-report-to-the-capital) |
 | [3310-remove-methods-from-project](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -1052,6 +1054,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [2368-reachable-nodes-with-restrictions](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level) |
+| [2477-minimum-fuel-cost-to-report-to-the-capital](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2477-minimum-fuel-cost-to-report-to-the-capital) |
 | [3310-remove-methods-from-project](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## DP on Trees
@@ -1075,6 +1078,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [1462-course-schedule-iv](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/1462-course-schedule-iv) |
 | [2076-process-restricted-friend-requests](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2076-process-restricted-friend-requests) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2368-reachable-nodes-with-restrictions) |
+| [2477-minimum-fuel-cost-to-report-to-the-capital](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2477-minimum-fuel-cost-to-report-to-the-capital) |
 | [3310-remove-methods-from-project](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sliding Window
