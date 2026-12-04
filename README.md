@@ -174,6 +174,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3965-finish-time-of-tasks-i](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3965-finish-time-of-tasks-i) |
 | [4020-elevator-requests-i](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/4020-elevator-requests-i) |
 ## Hash Table
 |  |
@@ -479,6 +480,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [3693-climbing-stairs-ii](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3965-finish-time-of-tasks-i](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3965-finish-time-of-tasks-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -707,6 +709,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3965-finish-time-of-tasks-i) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -768,6 +771,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [3310-remove-methods-from-project](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3965-finish-time-of-tasks-i) |
 ## Binary Tree
 |  |
 | ------- |
