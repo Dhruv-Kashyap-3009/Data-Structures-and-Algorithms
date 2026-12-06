@@ -116,6 +116,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [2049-count-nodes-with-the-highest-score](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2049-count-nodes-with-the-highest-score) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2140-solving-questions-with-brainpower](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2140-solving-questions-with-brainpower) |
@@ -768,6 +769,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2049-count-nodes-with-the-highest-score) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -1093,6 +1095,7 @@ This repo contains my code which I develop while learning Data Structures and Al
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/1462-course-schedule-iv) |
 | [2076-process-restricted-friend-requests](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 | [2368-reachable-nodes-with-restrictions](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2368-reachable-nodes-with-restrictions) |
 | [2477-minimum-fuel-cost-to-report-to-the-capital](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2477-minimum-fuel-cost-to-report-to-the-capital) |
 | [3310-remove-methods-from-project](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/3310-remove-methods-from-project) |
@@ -1467,4 +1470,16 @@ This repo contains my code which I develop while learning Data Structures and Al
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhruv-Kashyap-3009/Data-Structures-and-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
