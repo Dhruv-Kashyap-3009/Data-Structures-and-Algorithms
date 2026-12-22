@@ -20,28 +20,25 @@ class Solution {
     }
     public boolean isPalindrome(ListNode head) {
         if(head==null || head.next==null) return true;
-
+        
         ListNode slow = head;
-        ListNode fast = head.next;
+        ListNode fast = head.next.next;
 
         while(fast!=null && fast.next!=null){
             slow = slow.next;
             fast = fast.next.next;
         }
 
-        ListNode tempHead = slow.next;
-        slow.next = null;
+        ListNode head2 = reverse(slow.next);
 
-        tempHead = reverse(tempHead);
+        ListNode curr1 = head;
+        ListNode curr2 = head2;
 
-        ListNode c1 = head;
-        ListNode c2 = tempHead;
+        while(curr1!=null && curr2!=null){
+            if(curr1.val != curr2.val) return false;
 
-        while(c1!=null && c2!=null){
-            if(c1.val!=c2.val) return false;
-
-            c1 = c1.next;
-            c2 = c2.next;
+            curr1 = curr1.next;
+            curr2 = curr2.next;
         }
 
         return true;
