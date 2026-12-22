@@ -10,23 +10,18 @@
  */
 class Solution {
     public ListNode removeElements(ListNode head, int val) {
-        while(head!=null && head.val==val) head = head.next;
+        ListNode dummy = new ListNode(-1);
+        dummy.next = head;
 
-        if(head==null) return head;
+        ListNode curr = dummy;
 
-        ListNode prev = head;
-        ListNode curr = head.next;
-
-        while(curr!=null){
-            if(curr.val==val){
-                prev.next = curr.next;
-                curr=curr.next;
-            }else{
-                prev = curr;
-                curr = curr.next;
+        while(curr!=null && curr.next!=null){
+            while(curr.next!=null && curr.next.val==val){
+                curr.next = curr.next.next;
             }
+            curr = curr.next;
         }
 
-        return head;
+        return dummy.next;
     }
 }
