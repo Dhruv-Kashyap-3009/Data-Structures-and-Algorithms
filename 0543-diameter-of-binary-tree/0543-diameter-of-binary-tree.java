@@ -18,15 +18,16 @@ class Solution {
     private int height(TreeNode root){
         if(root==null) return 0;
 
-        int left = height(root.left);
-        int right = height(root.right);
+        int lh = height(root.left);
+        int rh = height(root.right);
 
-        maxDia = Math.max(maxDia, left+right);
+        maxDia = Math.max(maxDia, lh + rh);
 
-        return 1 + Math.max(left, right);
+        return 1 + Math.max(lh, rh);
     }
     public int diameterOfBinaryTree(TreeNode root) {
         height(root);
+
         return maxDia;
     }
 }
